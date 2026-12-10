@@ -104,6 +104,8 @@ Folder: [`01_DNN_function_fitting/`](01_DNN_function_fitting)
 
 **[`DNN_sin.ipynb`](01_DNN_function_fitting/DNN_sin.ipynb)** — A **Deep Neural Network (DNN)** approximating a sine function; a first look at deep-learning regression with TensorFlow/Keras.
 
+**[`DNN_sin_norm.ipynb`](01_DNN_function_fitting/DNN_sin_normalized.ipynb)** — A **Deep Neural Network (DNN)** approximating a sine function with input normalization to [-1, 1]; demonstrating how input normalization can improve curve-fitting performance without changing the network architecture.
+
 **[`DNN_template.ipynb`](01_DNN_function_fitting/DNN_template.ipynb)** — A reusable **feed-forward DNN** for 1-D regression. Selectable function modes generate the dataset:
 
 - `"sin"` – Sine wave function
